@@ -1,0 +1,19 @@
+{
+  "E_h_atom_sto3g": -0.46658184955727533,
+  "convergence_R": 0.735,
+  "convergence_error_mHa": 4.884981308350689e-12,
+  "convergence_evals": 90,
+  "grid_min_E": -1.1371170673457263,
+  "grid_min_R": 0.75,
+  "max_abs_error_mHa": 1.3967982326335004e-07,
+  "mean_abs_error_mHa": 5.8709580407089055e-09,
+  "n_parameters": 3,
+  "n_pauli_terms": 15,
+  "n_points": 45,
+  "n_qubits": 4,
+  "optimizer": "COBYLA",
+  "refined_E_min": -1.1373060510032658,
+  "refined_R_eq": 0.7348812557453153,
+  "runtime_s": 192.8,
+  "target": "qpp-cpu"
+}
